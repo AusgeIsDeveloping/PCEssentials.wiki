@@ -24,6 +24,7 @@ Here, if you click on it, you can see how heavily your CPU and RAM are loaded
 # **Information**
 
 Here, if you click on it, you can see who's the Developer and the languages that are currently supported
+
 ![Screenshot 2024-05-27 193500](https://github.com/AusgeIsDeveloping/PCEssentials/assets/170958486/dbe298b6-ba9a-455a-9368-a1425ffdf9fa)
 
 
@@ -32,6 +33,7 @@ Here, if you click on it, you can see who's the Developer and the languages that
 # **Wechsele zu Deutsch/Switch to english**
 
 ![Screenshot 2024-05-27 192920](https://github.com/AusgeIsDeveloping/PCEssentials/assets/170958486/4f172c3a-5bec-4136-bcb8-ad4577765521)
+
 ![Screenshot 2024-05-27 192825](https://github.com/AusgeIsDeveloping/PCEssentials/assets/170958486/cb58c44b-92c9-4af7-a8e1-43516bc975c5)
 
 
