@@ -4,6 +4,13 @@ Here are all Features!
 
 # First:
 Click on [download](https://github.com/AusgeIsDeveloping/PCEssentials/tree/main) and download the **latest** version of PCEssentials
+
+## 1.
+
+![Screenshot 2024-05-27 194245](https://github.com/AusgeIsDeveloping/PCEssentials/assets/170958486/c7f15a10-41db-42ad-9818-f7025cb083c8)
+
+## 2.
+
 ![Screenshot 2024-05-27 191736](https://github.com/AusgeIsDeveloping/PCEssentials/assets/170958486/58b4aa5f-0835-4f19-94e2-7115ab607adf)
 
 
