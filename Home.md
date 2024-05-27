@@ -10,6 +10,7 @@ Click on [download](https://github.com/AusgeIsDeveloping/PCEssentials/tree/main)
 
 
 Now click on the file
+
 You can close the CMD Console (We add it, to ignore antivirus programms)
 
 Now you can see 3 buttons, here is the explanation
