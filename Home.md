@@ -11,7 +11,8 @@ Click on [download](https://github.com/AusgeIsDeveloping/PCEssentials/tree/main)
 
 ## 2.
 
-![Screenshot 2024-05-27 191736](https://github.com/AusgeIsDeveloping/PCEssentials/assets/170958486/58b4aa5f-0835-4f19-94e2-7115ab607adf)
+![Screenshot 2024-05-27 191736](https://github.com/AusgeIsDeveloping/PCEssentials/assets/170958486/45019079-a9ce-4e0b-a1aa-b09efcf9891e)
+
 
 
 
